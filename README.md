@@ -6,7 +6,7 @@
 
 **A fast, free photo viewer for the Mac, in the spirit of the old Picasa Photo Viewer.**
 
-[**Download for macOS**](https://github.com/jackharvest/Casa/releases/latest)
+[**Download for macOS**](https://github.com/jackharvest/Casa/releases/latest) · [Linux (Wayland)](linux/README.md)
 
 <img src="docs/assets/viewer.png" alt="Casa showing a photo over a dimmed desktop, with the toolbar and filmstrip below" width="100%">
 
@@ -137,6 +137,13 @@ new.
 </div>
 
 Requires macOS 14 or later.
+
+## Linux
+
+There's a native Wayland port in [`linux/`](linux/README.md), written in Rust.
+It has the same instant open, folder walking, zoom to the cursor and filmstrip.
+Prebuilt x86-64 builds are on the
+[Releases](https://github.com/jackharvest/Casa/releases) page, tagged `linux-v…`.
 
 ## For developers
 

@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Casa
+GenericName=Photo Viewer
+Comment=A fast, chromeless photo viewer, in the spirit of the old Picasa Photo Viewer
+Exec=@BIN@ %F
+TryExec=@BIN@
+Icon=casa
+Terminal=false
+Categories=Graphics;Viewer;Photography;
+Keywords=photo;image;picture;viewer;picasa;
+MimeType=@MIME@
+StartupNotify=false

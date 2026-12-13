@@ -18,7 +18,9 @@ itself. The nostalgia is specifically for the viewer: it appeared instantly over
 whatever you were doing, let you walk a folder with the arrow keys, and got out
 of the way.
 
-macOS-only by choice. Cross-platform is explicitly not wanted.
+The Mac app is macOS-only by choice: it stays pure AppKit, with no cross-platform layer.
+The Linux port in `linux/` is a separate native Rust/Wayland app that follows the same traits. It is released
+under its own `linux-v*` tags, which are never marked Latest. See `linux/README.md`.
 
 `Casa` is a placeholder. **It cannot ship under that name** — Picasa is
 Google's trademark. Naming directions worth exploring: the lightbox/loupe

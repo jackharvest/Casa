@@ -1,0 +1,20 @@
+[package]
+name = "casa"
+version = "0.12.0"
+edition = "2024"
+
+[dependencies]
+fast_image_resize = { version = "6", features = ["image"] }
+femtovg = { version = "0.29", default-features = false, features = ["textlayout"] }
+glutin = { version = "0.32", default-features = false, features = ["egl", "wayland"] }
+glutin-winit = { version = "0.5", default-features = false, features = ["egl", "wayland"] }
+image = { version = "0.25", default-features = false, features = ["bmp", "exr", "gif", "hdr", "ico", "jpeg", "png", "pnm", "qoi", "tga", "tiff", "webp"] }
+libc = "0.2.191"
+libheif-rs = "3"
+md5 = "0.8.1"
+natord = "1.0.9"
+png = "0.18.1"
+raw-window-handle = { version = "0.6", default-features = false }
+resvg = "0.51.0"
+turbojpeg = { version = "1.5.1", default-features = false, features = ["pkg-config"] }
+winit = { version = "0.30", default-features = false, features = ["rwh_06", "wayland", "wayland-dlopen"] }
